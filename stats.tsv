@@ -1,0 +1,38 @@
+bmartin5692/bumper	402	77	GPL-3.0	Python	2021-06-05	0
+ClemensElflein/OpenMower	6759	412	NOASSERTION	Shell	2026-09-03	0
+ClemensElflein/xESC	378	46	NOASSERTION	C	2026-08-25	0
+codetiger/VacuumTiger	42	10	MIT	Rust	2026-09-20	0
+congatudo/Congatudo	115	37	Apache-2.0	TypeScript	2026-07-23	0
+congatudo/congatudo-add-on	43	9	MIT	Shell	2025-07-16	0
+denysdovhan/vacuum-card	1272	637	MIT	TypeScript	2026-11-05	0
+facebookresearch/home-robot	1252	156	MIT	Python	2024-05-24	0
+hello-robot/stretch_ai	251	52	Apache-2.0	Python	2026-11-13	1
+hello-robot/stretch_body	37	26	not specified	Python	2026-10-07	0
+hello-robot/stretch_ros2	129	73	not specified	Python	2026-10-06	0
+hello-robot/stretch_tutorials	17	11	NOASSERTION	Jupyter Notebook	2026-10-07	0
+huggingface/lerobot	29004	6114	Apache-2.0	Python	2026-11-20	0
+humbertogontijo/homeassistant-roborock	742	79	GPL-3.0	Python	2025-03-06	1
+Hypfer/Valetudo	10030	538	Apache-2.0	JavaScript	2026-11-18	0
+iRobotEducation/create3_docs	50	20	BSD-3-Clause	Python	2026-09-25	0
+iRobotEducation/create3_sim	133	80	BSD-3-Clause	C++	2026-09-25	0
+kaiaai/LDS	238	34	Apache-2.0	C++	2026-08-25	0
+koalazak/dorita980	1210	178	MIT	JavaScript	2026-02-27	0
+makerspet/oomwoo	13165	826	Apache-2.0	Python	2026-11-19	0
+makerspet/oomwoo-install	119	31	Apache-2.0	Python	2026-11-19	0
+makerspet/oomwoo-pcb	58	23	Apache-2.0	Python	2026-11-19	0
+ob-f/OpenBot	3677	699	MIT	Swift	2026-11-18	0
+PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor	1437	183	MIT	Python	2025-07-04	0
+PiotrMachowski/lovelace-xiaomi-vacuum-map-card	1957	290	MIT	TypeScript	2026-06-24	0
+Python-roborock/python-roborock	251	124	Apache-2.0	Python	2026-11-16	0
+rand256/valetudo	711	78	Apache-2.0	JavaScript	2025-08-19	0
+ros-navigation/navigation2	5090	2034	NOASSERTION	C++	2026-11-21	0
+rytilahti/python-miio	4344	602	GPL-3.0	Python	2026-07-25	0
+sca075/mqtt_vacuum_camera	185	18	Apache-2.0	Python	2026-11-18	0
+SIGRobotics-UIUC/LeKiwi	1521	167	Apache-2.0	none	2026-08-05	0
+Sollimann/CleanIt	327	18	MIT	Rust	2025-11-19	0
+SteveMacenski/slam_toolbox	2723	729	LGPL-2.1	C++	2026-11-02	0
+Tasshack/dreame-vacuum	2308	334	MIT	Python	2026-11-03	0
+TheRobotStudio/SO-ARM100	8178	763	Apache-2.0	none	2026-11-20	0
+timqian/bambot	980	96	Apache-2.0	TypeScript	2025-07-14	0
+turtlebot/turtlebot4	168	78	Apache-2.0	C++	2025-09-09	0
+Vector-Wangel/XLeRobot	5843	635	Apache-2.0	Python	2026-11-16	0
